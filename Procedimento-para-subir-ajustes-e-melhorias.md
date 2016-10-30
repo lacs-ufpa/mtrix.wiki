@@ -7,6 +7,7 @@ git checkout -b example_fix
 
 # adicionar as modificações do ajuste
 git add --all
+git commit
 
 # subir o novo branch
 git push origin example_fix
